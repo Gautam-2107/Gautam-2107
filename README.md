@@ -154,23 +154,7 @@ Interactive Power BI dashboard developed during my Business Intelligence Interns
 - Machine Learning
 - Data Engineering Fundamentals
 
----
 
-# 📊 GitHub Analytics
-
-<p align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Gautam-2107&show_icons=true&theme=github_dark&hide_border=true"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gautam-2107&layout=compact&theme=github_dark&hide_border=true"/>
-
-</p>
-
-<p align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Gautam-2107&theme=github-dark&hide_border=true"/>
-
-</p>
 
 ---
 
@@ -188,7 +172,7 @@ Interactive Power BI dashboard developed during my Business Intelligence Interns
 
 📧 **Email:** sgautamraju@gmail.com
 
-💼 **LinkedIn:** https://linkedin.com/in/YOUR-LINKEDIN
+💼 **LinkedIn:** www.linkedin.com/in/gautam-raju-saripalli-89876435a
 
 🌐 **GitHub:** https://github.com/Gautam-2107
 
