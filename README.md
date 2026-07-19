@@ -182,6 +182,6 @@ Interactive Power BI dashboard developed during my Business Intelligence Interns
 
 ### ⭐ Thanks for visiting my profile!
 
-*"Turning data into insights and ideas into intelligent solutions."*
+
 
 </div>
