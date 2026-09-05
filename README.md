@@ -14,7 +14,7 @@
 
 ---
 
-# 👨‍💻 About Me
+#  About Me
 
 - 🎓 B.Tech in Artificial Intelligence & Data Science (2024–2028)
 - 📍 Hyderabad, Telangana, India
